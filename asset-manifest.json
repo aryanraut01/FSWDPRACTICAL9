@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/FSWDPRACTICAL9/static/css/main.c2e1beed.css",
+    "main.js": "/FSWDPRACTICAL9/static/js/main.c921382f.js",
+    "static/js/453.70ccdfd7.chunk.js": "/FSWDPRACTICAL9/static/js/453.70ccdfd7.chunk.js",
+    "index.html": "/FSWDPRACTICAL9/index.html",
+    "main.c2e1beed.css.map": "/FSWDPRACTICAL9/static/css/main.c2e1beed.css.map",
+    "main.c921382f.js.map": "/FSWDPRACTICAL9/static/js/main.c921382f.js.map",
+    "453.70ccdfd7.chunk.js.map": "/FSWDPRACTICAL9/static/js/453.70ccdfd7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c2e1beed.css",
+    "static/js/main.c921382f.js"
+  ]
+}
